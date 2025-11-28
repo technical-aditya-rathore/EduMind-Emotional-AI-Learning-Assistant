@@ -302,18 +302,9 @@ Flask==2.2.5
 * If you enable voice analysis or analytics upload, require explicit user consent and provide a way to delete the data.
 * Include an accessible privacy policy and a toggle to opt-in/out of any data collection.
 
----
+-----
 
 
-t steps, contact
-
----
-
-## README.md (starter)
-
-A short README to include in the repo. Use the content in this document to populate `README.md` in the root.
-
----
 
 ## Licensing, Copyright & Disclaimer
 
